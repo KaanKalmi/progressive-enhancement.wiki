@@ -1,15 +1,18 @@
-## Schetsen:
+# Schetsen:
 ### FAQ pagina:
 
+***
 ### Switch Control:
 <img src="https://github.com/KaanKalmi/progressive-enhancement/assets/144000125/33ebb2b8-b8d1-49b6-b46c-3aa8c324e8a8" height=650px>
-
+***
 ### File upload met preview:
 
-
-## Code Uitleg:
+***
+# Code Uitleg:
 ### FAQ pagina:
 
+
+***
 ### Switch Control:
 ```html
 <label class="switch">
@@ -92,11 +95,11 @@ input:checked+.slider:before {
 > `.slider.round`: Dit richt zich op de `.slider` met de klassenronde. Het rondt de hoeken van de `.slider` af.
 
 > `.slider.round:before`: Dit richt zich op het pseudo-element vóór de `.slider` met de klassenronde. Het maakt het pseudo-element cirkelvormig.
-
+***
 ### File upload met preview:
 
-
-## Deze opdracht is done als:
+***
+# Deze opdracht is done als:
 - [ ] Je hebt minstens drie interactie componenten uitgewerkt en gedocumenteerd
 - [ ] De breakdownschetsen zijn opgenomen in je wiki
 - [ ] Bij elke schets staat een korte uitleg van de code
