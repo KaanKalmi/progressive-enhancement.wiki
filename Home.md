@@ -4,6 +4,7 @@
 ***
 ### Switch Control:
 <img src="https://github.com/KaanKalmi/progressive-enhancement/assets/144000125/33ebb2b8-b8d1-49b6-b46c-3aa8c324e8a8" height=650px>
+
 ***
 ### File upload met preview:
 
@@ -95,6 +96,7 @@ input:checked+.slider:before {
 > `.slider.round`: Dit richt zich op de `.slider` met de klassenronde. Het rondt de hoeken van de `.slider` af.
 
 > `.slider.round:before`: Dit richt zich op het pseudo-element vóór de `.slider` met de klassenronde. Het maakt het pseudo-element cirkelvormig.
+
 ***
 ### File upload met preview:
 
