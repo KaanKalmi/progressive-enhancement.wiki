@@ -11,7 +11,67 @@
 ### FAQ pagina:
 
 ### Switch Control:
+```html
+<label class="switch">
+	<input type="checkbox">
+	<span class="slider round"></span>
+</label>
+```
 
+```css
+.switch {
+	position: relative;
+	display: inline-block;
+	width: 4em;
+	height: 2em;
+	border: 5px dotted var(--purple);
+	border-radius: 1.8em;
+}
+
+.switch input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.slider {
+	position: absolute;
+	cursor: grab;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: var(--green);
+	transition: .4s;
+}
+
+.slider:before {
+	position: absolute;
+	content: "";
+	height:1.8rem;
+	width: 2rem;
+	left: .1rem;
+	bottom: .1rem;
+	background-color: var(--blue);
+	transition: .4s;
+}
+
+input:checked+.slider {
+	background-color: var(--yellow);
+}
+
+input:checked+.slider:before {
+	transform: translateX(1.75rem);
+}
+
+.slider.round {
+	border-radius: 1.8em;
+}
+
+.slider.round:before {
+	border-radius: 50%;
+}
+```
 ### File upload met preview:
 
 
