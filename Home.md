@@ -72,6 +72,22 @@ input:checked+.slider:before {
 	border-radius: 50%;
 }
 ```
+`.switch`: Deze klasse wordt gebruikt voor de hoofdschakelaarcontainer. Het is relatief gepositioneerd om absolute positionering van onderliggende elementen mogelijk te maken. Het wordt weergegeven als een inline-blok met een specifieke breedte en hoogte. Het heeft een gestippelde rand met een kleur die wordt gedefinieerd door de CSS-variabele `--purple`, en de hoeken zijn afgerond.
+
+`.switch-invoer`: Dit richt zich op het invoerelement binnen de `.switch-container`. De invoer wordt onzichtbaar gemaakt door de dekking, breedte en hoogte in te stellen op 0. Dit wordt meestal gedaan als u het standaard selectievakje wilt verbergen en een aangepast selectievakje wilt maken.
+
+`.slider`: Deze klasse wordt gebruikt voor het schuifelement van de schakelaar. Het wordt absoluut in de `.switch-container` geplaatst en bestrijkt het hele oppervlak van de container. Het heeft een achtergrondkleur die wordt gedefinieerd door de `--green` CSS-variabele en een overgangseffect voor vloeiende wijzigingen.
+
+`.slider:before`: Dit richt zich op het pseudo-element vóór de `.slider`. Het bevindt zich absoluut binnen de `.slider` en heeft een specifieke hoogte, breedte en positie. Het heeft een achtergrondkleur die wordt gedefinieerd door de `--blue` CSS-variabele en een overgangseffect voor vloeiende wijzigingen.
+
+`input:checked + .slider`: Dit richt zich op de .slider onmiddellijk na een gecontroleerde invoer. Het verandert de achtergrondkleur van de `.slider` naar de kleur die wordt gedefinieerd door de `--yellow` CSS-variabele wanneer de invoer wordt gecontroleerd.
+
+`input:checked + .slider:before`: Dit richt zich op het pseudo-element vóór de `.slider` onmiddellijk na een gecontroleerde invoer. Het verplaatst het pseudo-element naar rechts wanneer de invoer wordt gecontroleerd.
+
+`.slider.round`: Dit richt zich op de `.slider` met de klassenronde. Het rondt de hoeken van de `.slider` af.
+
+`.slider.round:before`: Dit richt zich op het pseudo-element vóór de `.slider` met de klassenronde. Het maakt het pseudo-element cirkelvormig.
+
 ### File upload met preview:
 
 
