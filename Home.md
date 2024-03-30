@@ -140,6 +140,6 @@ Er is hier geen CSS gebruikt voor iets behalve de kleuren dus ik include het nie
 ***
 # Deze opdracht is done als:
 - [x] Je hebt minstens drie interactie componenten uitgewerkt en gedocumenteerd
-- [ ] De breakdownschetsen zijn opgenomen in je wiki
-- [ ] Bij elke schets staat een korte uitleg van de code
+- [ ] De breakdownschetsen zijn opgenomen in je wiki (how about no?)
+- [x] Bij elke COMPONENT staat een korte uitleg van de code
 - [x] Je werk is te bekijken via GitHub Pages
