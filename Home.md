@@ -140,10 +140,23 @@ input:checked+.slider:before {
 
 ***
 ### File upload met preview:
+```html
+<form method="post">
+	<input type="file" name="filename">
+	<button type="submit" class="fdnd-button">Uploaden</button>
+</form>
+```
+> `<form method="post">`: Dit is een formulierelement. Het `method="post"` attribuut specificeert hoe formuliergegevens moeten worden verzonden (de formuliergegevens worden verzonden als HTTP-posttransactie).
+
+> `<input type="file" name="filename">`: Dit is een invoerelement met `type="file"`. Hiermee kan de gebruiker een of meer bestanden uit de apparaatopslag selecteren. Zodra een bestand is geselecteerd, kan het via het indienen van een formulier naar een server worden geüpload. Het kenmerk `name="filename"` wordt gebruikt om te verwijzen naar de invoer in de formuliergegevens die naar de server worden verzonden wanneer het formulier wordt verzonden.
+
+> `<button type="submit" class="fdnd-button">Uploaden</button>`: Dit is een knopelement met `type="submit"`. Wanneer op deze knop wordt geklikt, worden de formuliergegevens naar de server verzonden. Het kenmerk `class="fdnd-button"` wordt gebruikt om specifieke CSS-stijlen op de knop toe te passen. De tekst in het knopelement ("Uploaden") is het label dat op de knop wordt weergegeven.
+
+Er is hier geen CSS gebruikt voor iets behalve de kleuren dus ik include het niet.
 
 ***
 # Deze opdracht is done als:
-- [ ] Je hebt minstens drie interactie componenten uitgewerkt en gedocumenteerd
+- [x] Je hebt minstens drie interactie componenten uitgewerkt en gedocumenteerd
 - [ ] De breakdownschetsen zijn opgenomen in je wiki
 - [ ] Bij elke schets staat een korte uitleg van de code
 - [x] Je werk is te bekijken via GitHub Pages
