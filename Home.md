@@ -34,25 +34,8 @@
 
 > De tekst binnen de `<details>` maar buiten de `<summary>` ("Een frontend developer ontwerpt en bouwt websites in HTML, CSS en JavaScript. Deze frontend talen leer je bij ons, je hebt dus geen voorkennis nodig.") is de verborgen inhoud die wordt weergegeven wanneer op de samenvatting wordt geklikt.
 
-```css
-details{
-	margin: 1rem;
-	padding: 1rem;
-	background-color: var(--blue);
-	border: 1px solid var(--purple);
-	border-radius: 5px;
-	width: 450px;
-}
-summary{
-	font-size: 1.2rem;
-	font-weight: bold;
-	color: var(--purple);
-	padding: 0.5rem;
-	border-radius: 5px;
-	cursor: pointer;
-}
-```
-> Er is niks gedaan naast styling met de css voor de FAQ pagina, want je kan het gewoon maken met semantiek html!
+Er is hier geen CSS gebruikt voor iets behalve de kleuren dus ik include het niet.
+
 ***
 
 ### Switch Control:
