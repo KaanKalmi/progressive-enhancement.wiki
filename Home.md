@@ -12,8 +12,49 @@
 # Code Uitleg:
 ### FAQ pagina:
 
+```html
+<details>
+	<summary>Wat is frontend development?</summary>
+	Een frontend developer ...
+</details>
+<details>
+	<summary>Moet ik al kunnen coderen?</summary>
+	Nee, je hebt ...
+</details>
+<details>
+	<summary>Wat is een Associate Degree?</summary>
+	Een Associate degree-opleiding ...
+</details>
+```
+> `<details>`: Dit is het HTML-element dat een openbaarmakingswidget creëert waarin informatie alleen zichtbaar is wanneer de widget in een "open" staat wordt gezet. Met het element `<summary>` kan een samenvatting of label worden opgegeven.
 
+> `<summary>`: Dit is een onderliggend element van `<details>`. Het vertegenwoordigt een samenvatting, bijschrift of legenda voor de rest van de inhoud van het `<details>`-element. Wanneer een `<details>`-element direct wordt gevolgd door een `<summary>`, vertegenwoordigt de inhoud van de `<summary>` het label voor de openbaarmakingswidget.
+
+> De tekst in de `<summary>` tag ("Wat is frontend development?") is de vraag of titel die altijd zichtbaar zal zijn. Wanneer u op deze tekst klikt, wordt de rest van de inhoud binnen de `<details>`-tag maar buiten de `<summary>`-tag weergegeven of verborgen.
+
+> De tekst binnen de `<details>` maar buiten de `<summary>` ("Een frontend developer ontwerpt en bouwt websites in HTML, CSS en JavaScript. Deze frontend talen leer je bij ons, je hebt dus geen voorkennis nodig.") is de verborgen inhoud die wordt weergegeven wanneer op de samenvatting wordt geklikt.
+
+```css
+details{
+	margin: 1rem;
+	padding: 1rem;
+	background-color: var(--blue);
+	border: 1px solid var(--purple);
+	border-radius: 5px;
+	width: 450px;
+}
+summary{
+	font-size: 1.2rem;
+	font-weight: bold;
+	color: var(--purple);
+	padding: 0.5rem;
+	border-radius: 5px;
+	cursor: pointer;
+}
+```
+> Er is niks gedaan naast styling met de css voor de FAQ pagina, want je kan het gewoon maken met semantiek html!
 ***
+
 ### Switch Control:
 ```html
 <label class="switch">
