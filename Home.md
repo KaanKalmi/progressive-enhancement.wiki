@@ -39,11 +39,11 @@ Er is hier geen CSS gebruikt voor iets behalve de kleuren dus ik include het nie
 	<span class="slider round"></span>
 </label>
 ```
-> `<label class="switch">`: Dit is een labelelement met de klassenaam "switch". Het labelelement wordt gebruikt om een tekstbeschrijving te geven voor een formulierbesturingselement zoals invoer, en het verbetert de toegankelijkheid. In dit geval wordt het gebruikt als container voor de aangepaste schakelaarbediening.
+> `<label class="switch">`: Dit is een labelelement met de classname"switch". Het labelelement wordt gebruikt om een tekstbeschrijving te geven voor een formulierbesturingselement zoals input, en het verbetert de toegankelijkheid. In dit geval wordt het gebruikt als container voor de aangepaste schakelaarbediening.
 
-> `<input type="checkbox">`: Dit is een invoerelement van het type checkbox. Het is het eigenlijke formulierbesturingselement dat de status (aangevinkt of niet-aangevinkt) van de schakelaar vasthoudt. Het is verborgen met behulp van CSS in de originele code die u heeft opgegeven, en in plaats daarvan wordt een aangepaste gebruikersinterface weergegeven.
+> `<input type="checkbox">`: Dit is een input element van het type checkbox. Het is het eigenlijke formulierbesturingselement dat de status (aangevinkt of niet-aangevinkt) van de schakelaar vasthoudt. Het is verborgen met behulp van CSS in de originele code die u heeft opgegeven, en in plaats daarvan wordt een aangepaste gebruikersinterface weergegeven.
 
-> `<span class="slider round"></span>`: Dit is een span-element met de klassennamen "slider" en "round". Het wordt gebruikt om het schuifgedeelte van de aangepaste schakelaarbediening te maken. De klasse "slider" wordt gebruikt om het element op te maken als een schakelaarbediening, en de klasse "round" wordt gebruikt om het rond te maken. De stand van de schakelaar (aan of uit) wordt weergegeven door dit element met behulp van CSS naar links of rechts te verplaatsen.
+> `<span class="slider round"></span>`: Dit is een span-element met de classname "slider" en "round". Het wordt gebruikt om het schuifgedeelte van de aangepaste schakelaarbediening te maken. De class "slider" wordt gebruikt om het element op te maken als een schakelaarbediening, en de class "round" wordt gebruikt om het rond te maken. De stand van de schakelaar (aan of uit) wordt weergegeven door dit element met behulp van CSS naar links of rechts te verplaatsen.
 
 ```css
 .switch {
@@ -99,21 +99,21 @@ input:checked+.slider:before {
 	border-radius: 50%;
 }
 ```
-> `.switch`: Deze klasse wordt gebruikt voor de hoofdschakelaarcontainer. Het is relatief gepositioneerd om absolute positionering van onderliggende elementen mogelijk te maken. Het wordt weergegeven als een inline-blok met een specifieke breedte en hoogte. Het heeft een gestippelde rand met een kleur die wordt gedefinieerd door de CSS-variabele `--purple`, en de hoeken zijn afgerond.
+> `.switch`: Deze class wordt gebruikt voor de hoofdschakelaarcontainer. Het is relatief gepositioneerd om absolute positionering van onderliggende elementen mogelijk te maken. Het wordt weergegeven als een inline-blok met een specifieke breedte en hoogte. Het heeft een gestippelde rand met een kleur die wordt gedefinieerd door de CSS-variabele `--purple`, en de hoeken zijn afgerond.
 
-> `.switch-invoer`: Dit richt zich op het invoerelement binnen de `.switch-container`. De invoer wordt onzichtbaar gemaakt door de dekking, breedte en hoogte in te stellen op 0. Dit wordt meestal gedaan als u het standaard selectievakje wilt verbergen en een aangepast selectievakje wilt maken.
+> `.switch-input`: Dit richt zich op het input element binnen de `.switch-container`. De input wordt onzichtbaar gemaakt door de dekking, breedte en hoogte in te stellen op 0. Dit wordt meestal gedaan als u het standaard selectievakje wilt verbergen en een aangepast selectievakje wilt maken.
 
-> `.slider`: Deze klasse wordt gebruikt voor het schuifelement van de schakelaar. Het wordt absoluut in de `.switch-container` geplaatst en bestrijkt het hele oppervlak van de container. Het heeft een achtergrondkleur die wordt gedefinieerd door de `--green` CSS-variabele en een overgangseffect voor vloeiende wijzigingen.
+> `.slider`: Deze class wordt gebruikt voor het schuifelement van de schakelaar. Het wordt absoluut in de `.switch-container` geplaatst en bestrijkt het hele oppervlak van de container. Het heeft een achtergrondkleur die wordt gedefinieerd door de `--green` CSS-variabele en een overgangseffect voor vloeiende wijzigingen.
 
 > `.slider:before`: Dit richt zich op het pseudo-element vóór de `.slider`. Het bevindt zich absoluut binnen de `.slider` en heeft een specifieke hoogte, breedte en positie. Het heeft een achtergrondkleur die wordt gedefinieerd door de `--blue` CSS-variabele en een overgangseffect voor vloeiende wijzigingen.
 
-> `input:checked + .slider`: Dit richt zich op de .slider onmiddellijk na een gecontroleerde invoer. Het verandert de achtergrondkleur van de `.slider` naar de kleur die wordt gedefinieerd door de `--yellow` CSS-variabele wanneer de invoer wordt gecontroleerd.
+> `input:checked + .slider`: Dit richt zich op de .slider onmiddellijk na een gecontroleerde input. Het verandert de achtergrondkleur van de `.slider` naar de kleur die wordt gedefinieerd door de `--yellow` CSS-variabele wanneer de input wordt gecontroleerd.
 
-> `input:checked + .slider:before`: Dit richt zich op het pseudo-element vóór de `.slider` onmiddellijk na een gecontroleerde invoer. Het verplaatst het pseudo-element naar rechts wanneer de invoer wordt gecontroleerd.
+> `input:checked + .slider:before`: Dit richt zich op het pseudo-element vóór de `.slider` onmiddellijk na een gecontroleerde input . Het verplaatst het pseudo-element naar rechts wanneer de input wordt gecontroleerd.
 
-> `.slider.round`: Dit richt zich op de `.slider` met de klassenronde. Het rondt de hoeken van de `.slider` af.
+> `.slider.round`: Dit richt zich op de `.slider` met de class '.round'. Het rondt de hoeken van de `.slider` af.
 
-> `.slider.round:before`: Dit richt zich op het pseudo-element vóór de `.slider` met de klassenronde. Het maakt het pseudo-element cirkelvormig.
+> `.slider.round:before`: Dit richt zich op het pseudo-element vóór de `.slider` met de class '.round'. Het maakt het pseudo-element cirkelvormig.
 
 ***
 ### File upload met preview:
@@ -125,7 +125,7 @@ input:checked+.slider:before {
 ```
 > `<form method="post">`: Dit is een formulierelement. Het `method="post"` attribuut specificeert hoe formuliergegevens moeten worden verzonden (de formuliergegevens worden verzonden als HTTP-posttransactie).
 
-> `<input type="file" name="filename">`: Dit is een invoerelement met `type="file"`. Hiermee kan de gebruiker een of meer bestanden uit de apparaatopslag selecteren. Zodra een bestand is geselecteerd, kan het via het indienen van een formulier naar een server worden geüpload. Het kenmerk `name="filename"` wordt gebruikt om te verwijzen naar de invoer in de formuliergegevens die naar de server worden verzonden wanneer het formulier wordt verzonden.
+> `<input type="file" name="filename">`: Dit is een input element met `type="file"`. Hiermee kan de gebruiker een of meer bestanden uit de apparaatopslag selecteren. Zodra een bestand is geselecteerd, kan het via het indienen van een formulier naar een server worden geüpload. Het kenmerk `name="filename"` wordt gebruikt om te verwijzen naar de input in de formuliergegevens die naar de server worden verzonden wanneer het formulier wordt verzonden.
 
 > `<button type="submit" class="fdnd-button">Uploaden</button>`: Dit is een knopelement met `type="submit"`. Wanneer op deze knop wordt geklikt, worden de formuliergegevens naar de server verzonden. Het kenmerk `class="fdnd-button"` wordt gebruikt om specifieke CSS-stijlen op de knop toe te passen. De tekst in het knopelement ("Uploaden") is het label dat op de knop wordt weergegeven.
 
