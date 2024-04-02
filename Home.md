@@ -1,12 +1,6 @@
 # Schetsen:
-### FAQ pagina:
-
-***
 ### Switch Control:
 <img src="https://github.com/KaanKalmi/progressive-enhancement/assets/144000125/33ebb2b8-b8d1-49b6-b46c-3aa8c324e8a8" height=650px>
-
-***
-### File upload met preview:
 
 ***
 # Code Uitleg:
